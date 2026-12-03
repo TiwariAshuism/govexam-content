@@ -1,11 +1,10 @@
 {
   "pack_count": 8,
-  "question_identity_count": 112,
-  "release_version": 2,
+  "question_identity_count": 12,
+  "release_version": 3,
   "source_types": {
-    "original_practice": 24,
-    "synthetic_placeholder": 200
+    "original_practice": 24
   },
-  "synthetic_row_count": 200,
-  "translated_row_count": 224
+  "synthetic_row_count": 0,
+  "translated_row_count": 24
 }
