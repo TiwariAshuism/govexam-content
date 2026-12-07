@@ -1,0 +1,56 @@
+{
+  "version": 1,
+  "defaultTargetExam": "RRB NTPC",
+  "defaultTargetExamId": "rrb_ntpc",
+  "defaultCurrentTopic": "Mathematics",
+  "items": [
+    {
+      "firebaseExamId": "rrb_ntpc",
+      "targetName": "RRB NTPC",
+      "shortName": "RRB NTPC",
+      "category": "Railway",
+      "description": "Non-Technical Popular Categories",
+      "popular": true,
+      "active": true,
+      "catalogOrder": 10,
+      "categoryCountLabel": "4 Exams",
+      "tierLabel": "CBT 1 / CBT 2"
+    },
+    {
+      "firebaseExamId": "rrb_group_d",
+      "targetName": "RRB Group D",
+      "shortName": "Group D",
+      "category": "Railway",
+      "description": "Railway Group D recruitment",
+      "popular": true,
+      "active": true,
+      "catalogOrder": 20,
+      "categoryCountLabel": "4 Exams",
+      "tierLabel": "CBT"
+    },
+    {
+      "firebaseExamId": "rrb_alp",
+      "targetName": "RRB ALP",
+      "shortName": "RRB ALP",
+      "category": "Railway",
+      "description": "Assistant Loco Pilot",
+      "popular": true,
+      "active": true,
+      "catalogOrder": 30,
+      "categoryCountLabel": "4 Exams",
+      "tierLabel": "CBT 1 / CBT 2"
+    },
+    {
+      "firebaseExamId": "rrb_technician",
+      "targetName": "RRB Technician",
+      "shortName": "Technician",
+      "category": "Railway",
+      "description": "Railway Technician recruitment",
+      "popular": true,
+      "active": true,
+      "catalogOrder": 40,
+      "categoryCountLabel": "4 Exams",
+      "tierLabel": "CBT"
+    }
+  ]
+}
