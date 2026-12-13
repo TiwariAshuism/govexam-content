@@ -1,0 +1,25 @@
+{
+  "contract": "GovExam question CSV v1",
+  "input": "/Users/ashu/rrb_papers",
+  "generated_at": "2026-12-13",
+  "production_ready": false,
+  "required_human_steps": [
+    "Confirm source rights and provenance.",
+    "Classify subject and topic.",
+    "Pair independently verified English and Hindi translations.",
+    "Write and review explanations.",
+    "Review figures and image-only questions.",
+    "Set difficulty and verify every answer before approval."
+  ],
+  "counts": {
+    "binary_duplicate_papers": 3,
+    "draft_rows": 24941,
+    "paper_status_ocr_or_unsupported_layout": 16,
+    "paper_status_processed": 341,
+    "papers_processed": 357,
+    "question_anchors": 34914,
+    "review_rows": 34914,
+    "solution_documents": 20,
+    "unmapped_anchors": 9973
+  }
+}
